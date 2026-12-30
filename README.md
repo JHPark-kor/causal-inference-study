@@ -40,6 +40,8 @@
 
 감사합니다.
 
+**학습 기간** 2026.12.15 ~ 진행 중
+
 <br />
 
 ## Curriculum
@@ -57,6 +59,6 @@
 
 ## 실습 코드
 
-- [NLSY79 데이터 프로파일링](projects/01-causal-tree/codes/01_profiling_eda.ipynb) — 결측값, 중복 관측치, 변수 범위 점검
+- [`01_profiling_eda.ipynb`](projects/01-causal-tree/codes/01_profiling_eda.ipynb) — NLSY79 데이터의 결측값, 중복 관측치, 변수 범위 점검
 
 분석에 사용한 원자료와 실행 결과는 포함하지 않습니다.
